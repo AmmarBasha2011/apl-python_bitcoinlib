@@ -1,20 +1,20 @@
 {
-  "name": "python_bitcoinlib",
-  "package": "python-bitcoinlib",
-  "version": "1.0.0",
-  "title": "مكتبة python_bitcoinlib — مكتبة bitcoin للغة APL للغة APL",
-  "description": "مكتبة bitcoin للغة APL. كلمات عربية للغة APL تلف حزمة bitcoin.",
-  "entry": "python_bitcoinlib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-bitcoinlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_bitcoinlib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_bitcoinlib"
+ "name": "python_bitcoinlib",
+ "package": "python-bitcoinlib",
+ "version": "1.0.0",
+ "title": "مكتبة python_bitcoinlib للغة APL",
+ "description": "مكتبة bitcoin للغة APL. كلمات عربية للغة APL تلف حزمة bitcoin.",
+ "entry": "python_bitcoinlib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-bitcoinlib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_bitcoinlib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_bitcoinlib"
 }
